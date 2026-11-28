@@ -1,5 +1,9 @@
 # SKILL.mk — A Makefile-Format SKILL Document
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/Teaonly/SKILL.mk/version.svg)](https://yarkr.com/arks/teaonly/skill-mk)
+<!-- yarkr:badges:end -->
+
 This project proposes a specification for SKILL documents in Makefile format. These documents offer clear logical chains, low token consumption (on-demand loading), verifiability, and auditability.
 
 ## Why Makefile Format
@@ -221,6 +225,40 @@ TOTAL                                         66394      56451     -14%
 ## Status
 
 This is a **proof-of-concept** specification. It is designed to be compatible with most Agent Harness implementations.
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/teaonly/skill-mk) as the ark [teaonly/skill-mk](https://yarkr.com/arks/teaonly/skill-mk), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync teaonly/skill-mk
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:teaonly/skill-mk/caveman
+npx yarkr-cli add skill:teaonly/skill-mk/design-an-interface
+npx yarkr-cli add skill:teaonly/skill-mk/domain-model
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add teaonly/skill-mk
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/teaonly/skill-mk`.
+<!-- yarkr:install:end -->
 
 ## License
 
